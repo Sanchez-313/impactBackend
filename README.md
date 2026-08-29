@@ -2,7 +2,7 @@
 
 Django API for [ImpactMatch](https://spiffy-gingersnap-8d4ab2.netlify.app).
 
-- Live API: https://back-production-e26b.up.railway.app
+- Live API: https://impactbackend-production.up.railway.app
 - Frontend repo: https://github.com/SirPyae013/CURSOR_H
 
 ## Railway
